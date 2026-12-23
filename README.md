@@ -1,6 +1,9 @@
 # 💫 About Me:
-Beginner Python programmer<br>Vibe coder<br>Created and published "Fancy_Vanilla" Minecraft modpack<br>AI Prompt Engineer<br>Have experience with Minecraft modding environments<br>AI Outputs Reviewer
+​I’m a frontend and UI/UX developer focused on building interactive, 3D-driven websites, landing pages, and portfolio experiences that help modern brands stand out. Over the past year, I’ve built projects using HTML, CSS, Tailwind CSS, JavaScript, React, and Python, pairing clean frontend engineering with 3D and visual tools like Spline, Google Stitch, and Google Flow.
 
+​Beyond standard web builds, I enjoy crafting custom Minecraft mods, designing motion-rich product showcases, and refining AI prompts and outputs so clients get sharper, more reliable results faster. I’m especially drawn to working with ambitious brands that want a contemporary web presence and freelancers who need a memorable portfolio that actually converts.
+
+​Clients usually pick me for fast turnaround, flexible scheduling, clear English communication, and an obsession with polish. I genuinely enjoy turning rough ideas into smooth, high-impact interfaces in record time without cutting corners.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelrahman-abdulaziz-320338424) 
